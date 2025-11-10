@@ -1,0 +1,89 @@
+{
+  "1436712605162016890": {
+    "welcomeChannelId": "1437113452819648613",
+    "welcomeMessage": "Welcome {user} to the server!",
+    "roleId": "1436720601002803361",
+    "selfRolesChannelId": "1437262981850206279",
+    "selfRoles": [
+      "1437259911254769714",
+      "1437261733696897074"
+    ],
+    "selfRolesMessageId": "1437269720335122472",
+    "rulesMessageId": "1437276101809274950",
+    "rulesRoleId": "1436720601002803361",
+    "rulesEmoji": "✅",
+    "userData": {
+      "926400214754009109": {
+        "xp": 45,
+        "deathPoints": 9,
+        "voiceStartTime": null,
+        "lastMessageTime": 1762743917155
+      },
+      "1358276747522609153": {
+        "xp": 35,
+        "deathPoints": 7,
+        "voiceStartTime": null,
+        "lastMessageTime": 1762743910047
+      },
+      "1178667695772799046": {
+        "xp": 15,
+        "deathPoints": 3,
+        "voiceStartTime": null,
+        "lastMessageTime": 1762743371700
+      },
+      "1424546873821233172": {
+        "xp": 0,
+        "deathPoints": 0,
+        "voiceStartTime": null,
+        "lastMessageTime": 1762743934528
+      }
+    }
+  },
+  "1423414071776116788": {
+    "welcomeChannelId": null,
+    "welcomeMessage": "Welcome {user} to the server!",
+    "roleId": null,
+    "selfRolesChannelId": null,
+    "selfRolesMessageId": null,
+    "selfRoles": [],
+    "userData": {
+      "856629005212975114": {
+        "xp": 15,
+        "deathPoints": 3,
+        "voiceStartTime": null,
+        "lastMessageTime": 1762742634088
+      },
+      "926400214754009109": {
+        "xp": 5,
+        "deathPoints": 1,
+        "voiceStartTime": null,
+        "lastMessageTime": 1762742447632
+      },
+      "889367556664746055": {
+        "xp": 10,
+        "deathPoints": 2,
+        "voiceStartTime": null,
+        "lastMessageTime": 1762744766360
+      }
+    }
+  },
+  "1392952234563735757": {
+    "welcomeChannelId": null,
+    "welcomeMessage": "Welcome {user} to the server!",
+    "roleId": null,
+    "selfRolesChannelId": null,
+    "selfRolesMessageId": null,
+    "selfRoles": [],
+    "rulesMessageId": null,
+    "rulesRoleId": null,
+    "rulesEmoji": "✅",
+    "userData": {
+      "926400214754009109": {
+        "xp": 0,
+        "deathPoints": 0,
+        "voiceStartTime": null,
+        "lastMessageTime": 1762744369253
+      }
+    }
+  }
+}
